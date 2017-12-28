@@ -16,3 +16,9 @@ Along with the historical prices, as inspired from this [Medium post](https://ha
 The final internal state of the Recurrent Network is used as the representation of the current state of the agent.
 
 ## Implementation
+### Convolutional Network
+![model](https://github.com/samre12/deep-trading-agent/blob/master/assets/schema/ConvolutionThroughTime.png)
+### Stacked GRU 
+![model](https://github.com/samre12/deep-trading-agent/blob/master/assets/schema/GRUThroughTime.png)
+### Q Function Estimator
+![model](https://github.com/samre12/deep-trading-agent/blob/master/assets/schema/StateRepresentation.png)
